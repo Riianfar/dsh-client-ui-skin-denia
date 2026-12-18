@@ -97,12 +97,16 @@ dsh plugin --profile web add ../dsh-client-ui-skin-denia
 
 以下版本范围及验证日期来自上游声明。本分支已做自动化契约回归测试，尚未在真实 DSH Web / Electron 中验证显示效果。
 
-- DSH Web：0.1.0-rc.6 至 0.1.1-rc.2（dsh-web-frontend）
-- DSH 官方桌面端：0.2.0-rc.2（Electron，bundle 方式挂载；v0.0.8 起适配，见更新日志）
+- DSH Web：0.1.0-rc.6 至 0.3.0-rc.2（dsh-web-frontend）
+- DSH 官方桌面端：0.2.0-rc.2 至 0.3.0-rc.2（Electron，bundle 方式挂载；v0.0.8 起适配，见更新日志）
 - 平台：Web / 桌面端
-- 最近验证日期：2026-10-08
+- 最近验证日期：2026-12-15
 
 ## 更新日志
+
+### 未发布
+
+- 适配 DSH 0.3.0-rc.2：修复设置等页面的加载转圈动画（StateDot 嵌套图层结构），并更新兼容声明范围。
 
 ### 本分支同步说明（上游 v1.0.0）
 
